@@ -1,0 +1,8 @@
+{
+  "name": "— بنك الفروض والاختبارات الجزائري",
+  "description": "منصة تعليمية جزائرية شاملة لتصفح وتحميل ومشاركة فروض واختبارات جميع الأطوار التعليمية مع الحلول النموذجية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
